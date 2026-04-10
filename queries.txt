@@ -1,0 +1,5 @@
+?- child(X, john).
+?- sibling(mary, X).
+?- grandparent(john, X).
+?- cousin(alice, X).
+?- descendant(X, john).
